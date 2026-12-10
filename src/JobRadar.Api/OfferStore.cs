@@ -10,8 +10,8 @@ public sealed class OfferStore
 {
     private readonly ConcurrentDictionary<(string Source, string ExternalId), StoredOffer> _offers = new();
 
-    public bool TryGet(JobOffer offer, out StoredOffer? stored) =>
-        _offers.TryGetValue((offer.Source, offer.ExternalId), out stored);
+    public bool TryGet(string source, string externalId, out StoredOffer? stored) =>
+        _offers.TryGetValue((source, externalId), out stored);
 
     public void Save(StoredOffer stored) =>
         _offers[(stored.Offer.Source, stored.Offer.ExternalId)] = stored;
