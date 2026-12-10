@@ -1,0 +1,29 @@
+[
+  {
+    "source": "sample",
+    "externalId": "1",
+    "title": "Senior .NET Developer",
+    "company": "Example Software",
+    "url": "https://example.com/offers/1",
+    "description": "C#, ASP.NET Core, Azure, SQL. Remote.",
+    "receivedAt": "2026-12-10T08:00:00+01:00"
+  },
+  {
+    "source": "sample",
+    "externalId": "2",
+    "title": "Fullstack .NET Developer",
+    "company": "Example Fintech",
+    "url": "https://example.com/offers/2",
+    "description": ".NET 8 and Angular required. Hybrid, Wrocław.",
+    "receivedAt": "2026-12-10T09:00:00+01:00"
+  },
+  {
+    "source": "sample",
+    "externalId": "3",
+    "title": "Mid .NET Developer",
+    "company": "Example Logistics",
+    "url": "https://example.com/offers/3",
+    "description": "C#, microservices, Kubernetes nice to have. Remote.",
+    "receivedAt": "2026-12-10T10:00:00+01:00"
+  }
+]

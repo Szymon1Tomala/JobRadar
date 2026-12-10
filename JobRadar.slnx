@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/JobRadar.Api/JobRadar.Api.csproj" />
+    <Project Path="src/JobRadar.Contracts/JobRadar.Contracts.csproj" />
+    <Project Path="src/JobRadar.Evaluator/JobRadar.Evaluator.csproj" />
+    <Project Path="src/JobRadar.Fetcher/JobRadar.Fetcher.csproj" />
+  </Folder>
+</Solution>
